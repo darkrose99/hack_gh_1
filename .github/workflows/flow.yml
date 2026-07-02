@@ -1,5 +1,5 @@
 name: saludo
-  on: [push]
+on: [push]
 
 jobs:
   saludo:
